@@ -37,4 +37,4 @@ Concepte POO utilizate
 - Compoziție
 
 
-Fiecare membru al echipei este responsabil de dezvoltarea și testarea componentei repartizate. Colaborarea și integrarea componentelor se realizează prin intermediul GitHub, fiecare membru contribuind prin commit-uri proprii.
+

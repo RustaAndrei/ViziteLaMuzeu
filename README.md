@@ -1,6 +1,6 @@
 # ViziteLaMuzeu
 Aplicatie C# pentru organizarea vizitelor la muzeu
-Echipa – Proiectul Vizite la Muzeu
+Echipa 19 – Proiectul Vizite la Muzeu
 
 Rusta Andrei — Gestionarea persoanelor și expozițiilor
 

@@ -2,6 +2,8 @@
 Aplicatie C# pentru organizarea vizitelor la muzeu
 Echipa 19 – Proiectul Vizite la Muzeu
 
+# Împărțirea muncii propusă: 
+
 Rusta Andrei — Gestionarea persoanelor și expozițiilor
 
 - Funcționalități: Adăugarea și gestionarea vizitatorilor, gestionarea ghizilor și administrarea expozițiilor.

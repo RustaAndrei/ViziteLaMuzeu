@@ -4,7 +4,9 @@ Echipa 19 – Proiectul Vizite la Muzeu
 
 # MEMBRII ECHIPEI:
 Rusta Andrei
+
 Murgu Oana
+
 Râpă Mihai
 
 # Împărțirea muncii propusă: 
